@@ -1,2 +1,2 @@
 [Početna](Home)
-[O projektu](O projektu)
+[O projektu](O-projektu)
