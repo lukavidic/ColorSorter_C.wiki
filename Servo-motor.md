@@ -2,6 +2,9 @@
 
 ***
 U konkretnom slučaju ima ulogu zakretanja drvenog dijela koji fizički razdvaja žetone drugačijih boja. 
-![](https://thepihut.com/cdn/shop/products/towerpro-servo-motor-sg90-digital-towerpro-103048-40329593159875_800x.jpg?v=1680171444)
+<img src="https://shop.4tronix.co.uk/cdn/shop/products/SG90_04_1024x1024.jpg?v=1575537499" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
+
+
+
 
 
