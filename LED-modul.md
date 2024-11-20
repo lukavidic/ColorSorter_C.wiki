@@ -3,9 +3,10 @@
 Modul uključuje standardne LED diode koje su dostupne u različitim bojama, uključujući crvenu, zelenu, plavu i bijelu.
 
 ***
-U konkretnom slučaju ima ulogu signalizovanja početka rada sklopa, te je u pitanju crvena boja što znači da je u pitanju LED dioda izrađena od galijum-fosfida. 
+U konkretnom slučaju ima ulogu signalizovanja početka rada sklopa, te je u pitanju crvena boja što znači da je LED dioda izrađena od galijum-fosfida. 
 
-<img src="https://lh4.googleusercontent.com/proxy/hLe1hxeLU39_kpXBRjDG09cj2c9L3obpWKv2_Avp_F5EluSciFFfmFVDXVg3YjVVmcTBXSa00Gz0OcDwfl8ZWsCioFiiCLmwgx1Xh1jJ6TvLAr1HrY96q7ryImutriyznciUwXySQ" alt="HS-F08B" style="float:left; margin-right:15px;">
+<img src="https://lh4.googleusercontent.com/proxy/hLe1hxeLU39_kpXBRjDG09cj2c9L3obpWKv2_Av-p_F5EluSciFFfmFVDXVg3YjVVmcTBXSa00Gz0OcDwfl8ZWsCioFiiCLmwgx1Xh1jJ6TvLAr1HrY96q7ryImutriyznciUwXySQ" alt="HS-F08B" style="float:left; margin-right:15px;"
+width="300">
 
 _Izgled LED modula_
 
