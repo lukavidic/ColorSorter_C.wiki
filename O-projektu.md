@@ -1,7 +1,8 @@
-# **Color Sorter**
+Ovaj projekat osmišljen je kao praktičan zadatak za studente Elektrotehničkog fakulteta u okviru predmeta *Mikrokontrolerski sitemi* i *Računarska elektronika*. Cilj projekta je primjena teorijskih znanja u razvoju funkcionalnog uređaja, čime se podstiče razumjevanje principa rada mikrokontrolera i perifernih uređaja.
 
-Color Sorter je uređaj namjenjen za automatsko razvrstavanje objekata na osnovu njihove boje. Funkcioniše tako što koristi senzore za prepoznavanje boje i mehanički sistem za premještanje predmeta u odgovarajuće posude. 
-Veoma koristan alat za širok spektar primjena, od industrijskih procesa do edukativnih i demonstracionih projekata.
-Ideja za ovaj uređaj je proizašla iz potrebe za automatizacijom procesa koji se često obavljaju ručno i zahtjevaju mnogo vremena i preciznosti.
-![](https://www.why.gr/wp-content/uploads/2023/09/S9a1b560f8abe41d29eb87f55f0b5ac83Q.png)
-*Izgled Color Sorter sklopa*
+U narednim sekcijama su detaljno opisani projektni zahtjevi, principi rada sistema, kao i popis potrebnih komponenti za njegovu realizaciju. Projekat je osmišljen tako da razvija kreativnost i vjštine rjšavanja problema kod studenata, a istovremeno pruža priliku za sticanje praktičnog iskustva u programiranju i dizajniranju elektronskih sistema. Kroz rad na projektu, studenti se pripremaju za prmjenu stečenih znanja u realnim inženjerskim izazovima.
+
+Za realizaciju ovog projekta zaduženi su: 
+- Boško Branković (bosko.brankovic@student.etf.unibl.org)
+- Dejana Smiljanič (dejana.smiljanic@student.etf.unibl.org)
+- Jelena Radaković (jelena.radakovic@student.etf.unibl.org)
