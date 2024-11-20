@@ -1,3 +1,3 @@
-# 1. [Početna](Home)
-# 2. [O projektu](O-projektu)
-## 2.1 [Korištene komponente i njihov opis](Korištene-komponente-i-njihov-opis)
+# <span style="color:black;"> [Početna](Home)</span>
+# <span style="color:black;"> [O projektu](O-projektu)</span>
+## <span style="color:black;"> [Korištene komponente i njihov opis](Korištene-komponente-i-njihov-opis)</span>
