@@ -4,6 +4,7 @@ Modul uključuje standardne LED diode koje su dostupne u različitim bojama, ukl
 
 ***
 U konkretnom slučaju ima ulogu signalizovanja početka rada sklopa, te je u pitanju crvena boja što znači da je u pitanju LED dioda izrađena od galijum-fosfida. 
+
 <img src="http://www.hellostem.cn/ow-content/uploads/2_chuanganqi/hs-f08ahs-f08b/HS-KEY1B1.png" alt="HS-F08B" width="300" style="float:left; margin-right:15px;">
 
 _Izgled LED modula_
@@ -14,7 +15,9 @@ _Izgled LED modula_
 
 ## Specifikacije
 - Dimenzije: 
+
 <img src="http://www.hellostem.cn/ow-content/uploads/2_chuanganqi/hs-f08ahs-f08b/2023-05-09-22-35-03.png" alt="HS-F08B" width="300" style="float:left; margin-right:15px;">
+
 - Napon napajanja: 3.3V / 5V
 - Način povezivanja: Pin zaglavlje od 2,54 mm
 
