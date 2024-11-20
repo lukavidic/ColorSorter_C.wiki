@@ -1,1 +1,1 @@
-Добродишли на ColorSorter_C вики
+Dobro došli na Wiki stranicu napravljenu u sklopu projektnog zadatka iz Mikrokontrolerskih sistema.
