@@ -35,6 +35,12 @@ _Izgled servo motora_
 - Pozicija "-90" (pulse od 1 ms) je potpuno desno.
 <img src="https://www.studiopieters.nl/wp-content/uploads/2021/12/SG90-Servo.png" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
 
+## Povezivanje
+SG90 Micro Servo ima tri pina:
+- Crveni kabl: +Vcc (napajanje)
+- Narandžasti kabl: PWM (upravljački signal)
+- Smeđi kabl: GND (uzemljenje)
+<img src="https://components101.com/sites/default/files/component_pin/Servo-Motor-Wires.png" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
 ## [Datasheet - Servo Motor](https://github.com/lukavidic/ColorSorter_C/tree/dev/Datasheet/Servo_motor_datasheet)
 
 
