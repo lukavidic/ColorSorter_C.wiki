@@ -35,6 +35,8 @@ _Izgled servo motora_
 - Pozicija "-90" (pulse od 1 ms) je potpuno desno.
 <img src="https://www.studiopieters.nl/wp-content/uploads/2021/12/SG90-Servo.png" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
 
+## [Datasheet - Servo Motor](https://github.com/lukavidic/ColorSorter_C/tree/dev/Datasheet/Servo_motor_datasheet)
+
 
 
 
