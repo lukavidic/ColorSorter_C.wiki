@@ -5,7 +5,7 @@ Modul uključuje standardne LED diode koje su dostupne u različitim bojama, ukl
 ***
 U konkretnom slučaju ima ulogu signalizovanja početka rada sklopa, te je u pitanju crvena boja što znači da je u pitanju LED dioda izrađena od galijum-fosfida. 
 
-<img src="http://www.hellostem.cn/ow-content/uploads/2_chuanganqi/hs-f08ahs-f08b/HS-KEY1B1.png" alt="HS-F08B" width="300" style="float:left; margin-right:15px;">
+<img src="https://lh4.googleusercontent.com/proxy/hLe1hxeLU39_kpXBRjDG09cj2c9L3obpWKv2_Avp_F5EluSciFFfmFVDXVg3YjVVmcTBXSa00Gz0OcDwfl8ZWsCioFiiCLmwgx1Xh1jJ6TvLAr1HrY96q7ryImutriyznciUwXySQ" alt="HS-F08B" style="float:left; margin-right:15px;">
 
 _Izgled LED modula_
 
@@ -24,7 +24,7 @@ _Izgled LED modula_
 ## Povezivanje
 HS-F08A Light Module ima tri pina:
 - G: GND (uzemljenje ili - napajanje)
-- V: PWM (+ napajanje)
+- V: +Vcc (+ napajanje)
 - S: digitalni signalni pin
 
 <img src="http://www.hellostem.cn/ow-content/uploads/2_chuanganqi/hs-f08ahs-f08b/2023-05-09221559.png" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
