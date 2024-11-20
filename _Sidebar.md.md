@@ -1,5 +1,5 @@
-# 1. <span style="color:black;">[Početna](Home)</span>
-# 2. <span style="color:black;">[O projektu](O-projektu)</span>
-  ##  2.1. <span style="color:black;">[Analiza zahtjeva projekta](Analiza-zahtjeva-projekta)</span>
-   ## 2.2. <span style="color:black;">[Korištene komponente i njihov opis](Korištene-komponente-i-njihov-opis)</span>
-      ### 2.2.1. <span style="color:black;">[Servo motor](Servo-motor)</span>
+# 1. [Početna](Home)
+# 2. [O projektu](O-projektu)
+  ##  2.1. [Analiza zahtjeva projekta](Analiza-zahtjeva-projekta)
+   ## 2.2. [Korištene komponente i njihov opis](Korištene-komponente-i-njihov-opis)
+### 2.2.1 [Servo motor](Servo-motor)
