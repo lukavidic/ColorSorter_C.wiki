@@ -8,11 +8,11 @@ _Izgled servo motora_
 
 # Osnovne Informacije
 
-**Modulacija**:  analogni \
-**Okretni moment**: **4.8V**: 25.0 oz-in (1.80 kg-cm) \
-**Tip motora**: 3-pole  
-**Tip zupčanika**: Plastika  
-**Rotacija/Podrška**: Bushing  
+- **Modulacija**:  analogni \
+- **Okretni moment**: **4.8V**: 25.0 oz-in (1.80 kg-cm) \
+- **Tip motora**: 3-pole  
+- **Tip zupčanika**: Plastika  
+- **Rotacija/Podrška**: Bushing  
 
 ## Specifikacije
 - **Težina**: 9 g  
