@@ -29,6 +29,8 @@ _Izgled servo motora_
 - **Ciklus pulsa**: cca 20 ms  
 - **Širina pulsa**: 500-2400 µs
 
+<img src="https://www.studiopieters.nl/wp-content/uploads/2021/12/SG90-Servo.png" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
+
 ## Pozicije
 - Pozicija "0" (pulse od 1.5 ms) je srednja pozicija.  
 - Pozicija "90" (pulse od 2 ms) je potpuno levo.  
