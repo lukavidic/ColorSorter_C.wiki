@@ -3,6 +3,7 @@
 ***
 U konkretnom slučaju ima ulogu zakretanja drvenog dijela koji fizički razdvaja žetone drugačijih boja. 
 <img src="https://shop.4tronix.co.uk/cdn/shop/products/SG90_04_1024x1024.jpg?v=1575537499" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
+_ Izgled servo motora _
 
 
 
