@@ -8,30 +8,11 @@ _Izgled servo motora_
 
 # Osnovne Informacije
 
-**Modulacija**:  
-**Okretni moment**:  
-**Brzina**:  
-**Težina**:  
-**Dimenzije**:  
-**Analogni**  
-
-- **4.8V**: 25.0 oz-in (1.80 kg-cm)  
-- **4.8V**: 0.10 sec/60°  
-- **Težina**: 0.32 oz (9.0 g)  
-- **Dužina**: 0.91 in (23.1 mm)  
-- **Širina**: 0.48 in (12.2 mm)  
-- **Visina**: 1.14 in (29.0 mm)  
-
+**Modulacija**:  analogni \
+**Okretni moment**: **4.8V**: 25.0 oz-in (1.80 kg-cm) \
 **Tip motora**: 3-pole  
 **Tip zupčanika**: Plastika  
 **Rotacija/Podrška**: Bushing  
-
-## Dodatne Specifikacije
-
-- **Opseg rotacije**: 180°  
-- **Ciklus pulsa**: cca 20 ms  
-- **Širina pulsa**: 500-2400 µs
-
 
 ## Specifikacije
 - **Težina**: 9 g  
@@ -41,6 +22,12 @@ _Izgled servo motora_
 - **Radni napon**: 4.8 V (~5V)  
 - **Širina mrtve zone**: 10 μs  
 - **Temperaturni opseg**: od 0 ºC do 55 ºC  
+
+## Dodatne Specifikacije
+
+- **Opseg rotacije**: 180°  
+- **Ciklus pulsa**: cca 20 ms  
+- **Širina pulsa**: 500-2400 µs
 
 ## Pozicije
 - Pozicija "0" (pulse od 1.5 ms) je srednja pozicija.  
