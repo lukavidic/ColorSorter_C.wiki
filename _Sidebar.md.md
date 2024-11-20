@@ -3,3 +3,4 @@
   ##  2.1. [Analiza zahtjeva projekta](Analiza-zahtjeva-projekta)
    ## 2.2. [Korištene komponente i njihov opis](Korištene-komponente-i-njihov-opis)
 ### 2.2.1 [Servo motor](Servo-motor)
+### 2.2.2 [LED modul](LED-modul)
