@@ -31,7 +31,7 @@ _Izgled servo motora_
 
 ## Pozicije
 - Pozicija "0" (pulse od 1.5 ms) je srednja pozicija.  
-- Pozicija "90" (pulse od 2 ms) je potpuno levo.  
+- Pozicija "90" (pulse od 2 ms) je potpuno lijevo.  
 - Pozicija "-90" (pulse od 1 ms) je potpuno desno.
 <img src="https://www.studiopieters.nl/wp-content/uploads/2021/12/SG90-Servo.png" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
 
