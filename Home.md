@@ -1,7 +1,7 @@
 # **Color Sorter**
 
 
-Dobro došli na Wiki stranicu napravljenu u sklopu projektnog zadatka iz Mikrokontrolerskih sistema.
+Dobro došli na Wiki stranicu napravljenu u sklopu projektnog zadatka iz Mikrokontrolerskih sistema/Računarske elektronike.
 - Color Sorter je uređaj namjenjen za automatsko razvrstavanje objekata na osnovu njihove boje. 
 Funkcioniše tako što koristi senzore za prepoznavanje boje i mehanički sistem za premještanje predmeta u odgovarajuće posude. 
 Veoma koristan alat za širok spektar primjena, od industrijskih procesa do edukativnih i demonstracionih projekata.
