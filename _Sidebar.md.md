@@ -9,4 +9,4 @@
 ### 2.2.5 [RGB senzor](RGB-senzor)
 ### 2.2.6 [LED dioda za osvjetljenje](LED-dioda-za-osvjetljenje)
 ### 2.2.7 [WiFi modul](WiFi-modul)
-### 2.2.8 [ON/OFF dugme i RESET dugme](ON/OFF-dugme-i-RESET-dugme)
+### 2.2.8 [Dugme](Dugme)
