@@ -1,6 +1,9 @@
 # **Uvod u PIC24FJ64GA702 Mikrokontroler**
 PIC24FJ64GA702 je 16-bitni mikrokontroler kompanije Microchip, poznat po svojoj niskoj potrošnji energije i pouzdanim performansama. Ovaj model ima 64KB Fleš memorije i 8KB SRAM-a, što ga čini pogodnim za širok spektar ugrađenih aplikacija. Zbog svojih ugrađenih digitalnih signalnih mogućnosti (DSP) i podrške za različite komunikacione protokole kao što su UART, SPI, i I²C, koristi se u projektima koji zahtjevaju efikasnu obradu podataka i komunikaciju između uređaja.
 
+![download](https://github.com/user-attachments/assets/b89ba314-f144-4a64-bbbe-bc87bb6bac31)
+
+
 ## Ključne Karakteristike
 
 **Memorija i Procesiranje**
@@ -15,6 +18,30 @@ PIC24FJ64GA702 je 16-bitni mikrokontroler kompanije Microchip, poznat po svojoj 
 * UART, SPI, i I²C za fleksibilne opcije komunikacije
 * USB 2.0 kompatibilnost (u zavisnosti od modela)
 * Povezivanje sa raznim perifernim uređajima, poput senzora, displeja i drugih mikrokontrolera
+
+## Osnovno povezivanje mikrokontrolera
+
+**Napajanje:**
+
+* VDD: Povezati na  +3.3V.
+* VSS: Povezati na masu (GND).
+* Potrebno je dodati 0.1μF i 10μF kondenzatore između VDD i VSS za stabilizaciju.
+
+**Reset Pin:**
+
+* MCLR: Povezati na +3.3V preko otpornika od 10kΩ za reset funkciju.
+
+**Takt (Oscilator):**
+
+* OSC1/OSC2: Priključiti eksterni kristal ako se koristi; inače konfigurisati internu frekvencu.
+
+**Programiranje:**
+
+* PGED/PGEC: Povezati sa ICSP programatorom za kodiranje i debugging.
+
+
+![Screenshot 2024-11-26 113539](https://github.com/user-attachments/assets/cfbb6cad-3b5c-45d4-ab6f-3bdca32462b5)
+
 
 **Ulazno/Izlazne Mogućnosti**
 
