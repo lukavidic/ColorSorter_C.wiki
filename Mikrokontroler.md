@@ -1,6 +1,8 @@
 # **Uvod u PIC24FJ64GA702 Mikrokontroler**
 PIC24FJ64GA702 je 16-bitni mikrokontroler kompanije Microchip, poznat po svojoj niskoj potrošnji energije i pouzdanim performansama. Ovaj model ima 64KB Fleš memorije i 8KB SRAM-a, što ga čini pogodnim za širok spektar ugrađenih aplikacija. Zbog svojih ugrađenih digitalnih signalnih mogućnosti (DSP) i podrške za različite komunikacione protokole kao što su UART, SPI, i I²C, koristi se u projektima koji zahtjevaju efikasnu obradu podataka i komunikaciju između uređaja.
 
+<img src="https://www.microchip.com/_images/ics/medium-PIC24FJ64GA702-SSOP-28.png" style="float:left; margin-right:15px;"
+width="300">
 
 ## Ključne Karakteristike
 
