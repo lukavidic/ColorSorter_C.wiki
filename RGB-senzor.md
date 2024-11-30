@@ -40,7 +40,7 @@ Podržane funkcionalnosti:
 
 <img src="https://cdn1-shop.mikroe.com/img/product/color-10-click/color-10-click-large_default-72x.jpg" alt="SG90 9g Micro Servo" width="300" style="float:left; margin-right:15px;">
 
-## [Datasheet - LED Modul](https://github.com/lukavidic/ColorSorter_C/tree/dev/Datasheet/Color_10_click_datasheet)
+## [Datasheet - Color 12 Click](https://github.com/lukavidic/ColorSorter_C/tree/dev/Datasheet/Color_10_click_datasheet)
 
 
 
