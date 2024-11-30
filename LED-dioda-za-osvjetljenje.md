@@ -1,1 +1,1 @@
-nepoznato
+Komponenta će biti dodana naknadno ako bude potrebe.
