@@ -55,3 +55,5 @@ PICkit3 se povezuje sa mikrokontrolerom preko ICSP zaglavlja, najčešće sa 5 i
 
 Napomena: Uvijek provjeriti dokumentaciju mikrokontrolera za tačne ICSP pinove.
 
+
+![PICKit3-Pinout](https://github.com/user-attachments/assets/2f185c74-5a5a-4137-90cb-9baeaa6db11d)
