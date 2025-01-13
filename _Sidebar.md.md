@@ -1,4 +1,6 @@
-# <a href="Home" style="color: green;">Početna</a>
+
+
+# <a href="Home" style="color: black;">Početna</a>
 # <a href="O-projektu" style="color: green;">O projektu</a>
 ## <a href="Analiza-zahtjeva-projekta" style="color: green;">Analiza zahtjeva projekta</a>
 ## <a href="Komponente-i-njihov-opis" style="color: green;">Komponente i njihov opis</a>
