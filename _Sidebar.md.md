@@ -11,3 +11,4 @@
 ### 2.2.7 [WiFi modul](WiFi-modul)
 ### 2.2.8 [Dugme](Dugme)
 ### 2.2.9 [PICkit3 programer/dibager](PICkit3)
+# 3. [Štampana pločica](3.-Štampana-pločica)
