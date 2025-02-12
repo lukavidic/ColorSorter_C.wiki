@@ -11,4 +11,5 @@
 ### <a href="WiFi-modul" style="color: green;">2.2.7 WiFi modul</a>
 ### <a href="Dugme" style="color: green;">2.2.8 Dugme</a>
 ### <a href="PICkit3" style="color: green;">2.2.9 PICkit3 programer/dibager</a>
-# <a href="3.-Štampana-pločica" style="color: green;">3. Štampana pločica</a>
+# <a href="3.-Projektovanje električne šeme u alatu KiCad" style="color: green;">3. Projektovanje električne šeme u alatu KiCad</a>
+# <a href="3.-Projektovanje PCB-a u alatu KiCad" style="color: green;">3. Projektovanje električne šeme u alatu KiCad</a>
