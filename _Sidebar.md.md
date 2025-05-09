@@ -13,3 +13,4 @@
 ### <a href="PICkit3" style="color: green;">2.2.9 PICkit3 programer/dibager</a>
 # <a href="3. Projektovanje električne šeme u alatu KiCad" style="color: green;">3. Projektovanje električne šeme u alatu KiCad</a>
 # <a href="4. Projektovanje PCB-a u alatu KiCad" style="color: green;">4. Projektovanje PCB-a u alatu KiCad</a>
+# <a href="5. Firmver i aplikacija" style="color: green;">5. Firmver i aplikacija</a>
