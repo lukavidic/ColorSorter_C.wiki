@@ -9,4 +9,6 @@ Ideja za ovaj uređaj je proizašla iz potrebe za automatizacijom procesa koji s
 ![](https://www.why.gr/wp-content/uploads/2023/09/S9a1b560f8abe41d29eb87f55f0b5ac83Q.png)
 *Izgled Color Sorter sklopa*
 
-Sa Vaše desne strane nalazi se meni u kojem možete pogledati detalje vezane za dokumentaciju samog projekta.
+Sa Vaše desne strane nalazi se meni u kojem možete pogledati detalje vezane za dokumentaciju samog projekta. 
+
+### Klikom na [link](https://github.com/lukavidic/ColorSorter_C/blob/main/MKS-video-promo.mp4) možete preuzeti promo video kojim je obuhvaćen cjelokupan tok razvoja projekta i prikazan konačni izgled sklopa. 
